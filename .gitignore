@@ -1,0 +1,5 @@
+### Maven & Secrets ###
+target/
+.idea/
+.env
+application-secret.properties
